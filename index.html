@@ -1,60 +1,196 @@
-# Privacy Policy – AI Marketing Facebook
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Privacy Policy for AI Marketing Facebook, a tool for preparing and managing Facebook Page marketing content.">
+  <title>Privacy Policy | AI Marketing Facebook</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080c18;
+      --surface: rgba(17, 24, 45, .82);
+      --surface-strong: #111a30;
+      --text: #f2f5ff;
+      --muted: #a7b1c9;
+      --line: rgba(171, 189, 232, .14);
+      --blue: #72a8ff;
+      --cyan: #62e4db;
+      --purple: #a68cff;
+      --radius: 22px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(ellipse at 12% 0%, rgba(74, 111, 242, .20), transparent 34rem),
+        radial-gradient(ellipse at 96% 24%, rgba(80, 226, 215, .10), transparent 30rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: #91bcff; text-underline-offset: 3px; }
+    a:hover { color: var(--cyan); }
+    .page { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 78px; border-bottom: 1px solid var(--line);
+    }
+    .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; font-weight: 720; letter-spacing: -.02em; }
+    .brand-mark {
+      display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px;
+      color: #07111f; background: linear-gradient(135deg, var(--cyan), #83a9ff 65%, var(--purple));
+      box-shadow: 0 8px 28px rgba(93, 144, 255, .22);
+    }
+    .top-note { color: var(--muted); font-size: .88rem; }
+    .hero { padding: 76px 0 48px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--cyan); font-size: .76rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 22px; height: 1px; background: currentColor; }
+    h1 { max-width: 780px; margin: 17px 0 16px; font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.03; letter-spacing: -.065em; }
+    .gradient-text { background: linear-gradient(105deg, #fff 8%, #a9c4ff 48%, #70e5da 100%); color: transparent; background-clip: text; -webkit-background-clip: text; }
+    .hero-copy { max-width: 690px; margin: 0; color: var(--muted); font-size: clamp(1rem, 2vw, 1.13rem); }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .pill { padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.035); color: #c9d4ed; font-size: .82rem; }
+    .layout { display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 24px; align-items: start; padding-bottom: 72px; }
+    .toc { position: sticky; top: 20px; padding: 20px 15px; border: 1px solid var(--line); border-radius: 18px; background: rgba(14, 20, 38, .7); }
+    .toc-title { margin: 0 10px 10px; color: #71809f; font-size: .72rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
+    .toc a { display: block; padding: 8px 10px; border-radius: 9px; color: #c5cde0; font-size: .88rem; text-decoration: none; }
+    .toc a:hover, .toc a:focus-visible { background: rgba(114, 168, 255, .1); color: white; outline: none; }
+    .policy { display: grid; gap: 15px; }
+    .section { scroll-margin-top: 20px; padding: 27px 30px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, rgba(20, 29, 53, .9), rgba(13, 19, 36, .83)); box-shadow: 0 18px 50px rgba(0,0,0,.10); }
+    .section-head { display: flex; align-items: center; gap: 13px; margin-bottom: 12px; }
+    .section-number { display: grid; flex: 0 0 auto; place-items: center; width: 34px; height: 34px; border: 1px solid rgba(114,168,255,.23); border-radius: 11px; background: rgba(114,168,255,.09); color: var(--blue); font-size: .78rem; font-weight: 760; }
+    h2 { margin: 0; font-size: 1.18rem; line-height: 1.35; letter-spacing: -.02em; }
+    p { margin: 9px 0 0; color: #bac4d8; }
+    ul { margin: 12px 0 0; padding-left: 21px; color: #bac4d8; }
+    li { padding: 3px 0 3px 4px; }
+    li::marker { color: var(--cyan); }
+    strong { color: #e8edfa; font-weight: 650; }
+    .callout { margin-top: 17px; padding: 14px 16px; border-left: 2px solid var(--cyan); border-radius: 0 12px 12px 0; background: rgba(98, 228, 219, .055); color: #c7d5e3; font-size: .93rem; }
+    .contact-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 15px; padding: 17px; border: 1px solid rgba(98,228,219,.17); border-radius: 15px; background: rgba(98,228,219,.045); }
+    .contact-label { color: var(--muted); font-size: .82rem; }
+    .contact-value { color: #f1f7ff; font-weight: 680; }
+    footer { display: flex; justify-content: space-between; gap: 16px; padding: 23px 0 32px; border-top: 1px solid var(--line); color: #78849e; font-size: .82rem; }
+    @media (max-width: 760px) {
+      .page { width: min(100% - 28px, 620px); }
+      .topbar { min-height: 68px; }
+      .top-note { display: none; }
+      .hero { padding: 55px 0 34px; }
+      .layout { display: block; }
+      .toc { position: static; margin-bottom: 16px; padding: 14px; }
+      .toc-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; }
+      .toc a { font-size: .82rem; }
+      .section { padding: 22px 19px; border-radius: 18px; }
+      footer { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="page topbar">
+    <a class="brand" href="#top" aria-label="AI Marketing Facebook home">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>AI Marketing Facebook</span>
+    </a>
+    <span class="top-note">Privacy, clearly explained.</span>
+  </header>
 
-**Last updated: December 20, 2026**
+  <main id="top" class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <span class="eyebrow">Trust &amp; transparency</span>
+      <h1 id="page-title"><span class="gradient-text">Privacy Policy</span></h1>
+      <p class="hero-copy">This policy explains what information AI Marketing Facebook handles, why it is used, and the choices available to you when preparing and managing Facebook Page marketing content.</p>
+      <div class="hero-meta" aria-label="Policy highlights">
+        <span class="pill">Local-first application</span>
+        <span class="pill">No Facebook password required</span>
+        <span class="pill">You control publishing</span>
+      </div>
+    </section>
 
-## 1. Introduction
+    <div class="layout">
+      <nav class="toc" aria-label="Policy sections">
+        <p class="toc-title">On this page</p>
+        <div class="toc-links">
+          <a href="#introduction">Introduction</a>
+          <a href="#information">Information We Collect</a>
+          <a href="#use">How We Use Information</a>
+          <a href="#storage">Data Storage and Security</a>
+          <a href="#third-parties">Third-Party Services</a>
+          <a href="#deletion">Data Deletion</a>
+          <a href="#changes">Changes to This Policy</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
 
-AI Marketing Facebook is a marketing support application designed to help users create and manage promotional content for Facebook Pages.
+      <div class="policy">
+        <section class="section" id="introduction">
+          <div class="section-head"><span class="section-number">01</span><h2>Introduction</h2></div>
+          <p>AI Marketing Facebook is a marketing content management application designed to help its operator organize product information, prepare promotional copy, schedule content, and, when explicitly configured, publish content to a Facebook Page.</p>
+          <p>This Privacy Policy describes how information is handled by the application. The application does not ask for or use your Facebook account password. Facebook access, when enabled, uses Meta authorization and Page access credentials.</p>
+        </section>
 
-We respect your privacy and are committed to protecting personal information.
+        <section class="section" id="information">
+          <div class="section-head"><span class="section-number">02</span><h2>Information We Collect</h2></div>
+          <p>The application may process information entered or configured by its operator, including:</p>
+          <ul>
+            <li>Product details such as SKU, product name, verified specifications, price, and image file path.</li>
+            <li>Marketing drafts, scheduling details, publication status, activity records, and API error details.</li>
+            <li>Meta Page identifiers and OAuth access credentials when Meta integration is configured.</li>
+            <li>An OpenAI API key and model setting when AI content generation is configured.</li>
+          </ul>
+          <p>The application is designed to run locally. It does not intentionally collect unrelated personal information or Facebook passwords.</p>
+        </section>
 
-## 2. Information We Collect
+        <section class="section" id="use">
+          <div class="section-head"><span class="section-number">03</span><h2>How We Use Information</h2></div>
+          <p>Information is used to manage the product catalog, generate and edit marketing drafts, validate content, maintain schedules, display activity history, and support authorized Facebook Page publishing.</p>
+          <p>When AI generation is requested, relevant product details and the writing instructions for that request are sent to OpenAI to produce text. Product image files are selected and handled locally by the application and are not included in the text-generation request.</p>
+          <p>Information is not sold. The application does not send data to services other than those configured for the requested feature, such as OpenAI for AI generation or Meta for authorized Facebook Page functions.</p>
+        </section>
 
-The application may access the following information when authorized by the user:
+        <section class="section" id="storage">
+          <div class="section-head"><span class="section-number">04</span><h2>Data Storage and Security</h2></div>
+          <p>Product, draft, schedule, and activity data are stored in a local SQLite database. Product images are stored in the configured local assets directory. Configuration values and API credentials are intended to be kept in a local <code>.env</code> file, which should not be committed to source control.</p>
+          <p>Access to the computer and project directory should be limited to authorized people. The operator is responsible for protecting the device, backups, environment file, and any exported data. Local storage may not be encrypted by the application, so appropriate operating-system and disk protections should be used.</p>
+        </section>
 
-- Facebook Page information.
-- Page access tokens required for authorized operations.
-- Page posts and engagement information, where permitted.
-- Information voluntarily provided by users for marketing content generation.
+        <section class="section" id="third-parties">
+          <div class="section-head"><span class="section-number">05</span><h2>Third-Party Services</h2></div>
+          <p><strong>OpenAI:</strong> If AI content generation is enabled and used, the application sends the product information needed for the prompt and generation settings to the OpenAI API. OpenAI processes that request under its own terms and privacy documentation.</p>
+          <p><strong>Meta:</strong> If Meta integration is configured and an authorized publishing action is performed, the application sends the selected post content and, where applicable, its image to Meta. Meta handles that information under its own terms and privacy policies.</p>
+          <p>Use of these services is subject to their current policies. No third-party service is contacted for a feature that has not been configured or invoked.</p>
+        </section>
 
-## 3. How We Use Information
+        <section class="section" id="deletion">
+          <div class="section-head"><span class="section-number">06</span><h2>Data Deletion</h2></div>
+          <p>The application operator can remove product, draft, schedule, and activity data from the local database and delete associated image files from the project’s assets directory. Backups must be removed separately.</p>
+          <p>To stop Meta access, remove the local Meta credentials and revoke the application’s access through the relevant Meta account settings. To stop OpenAI access, remove the local OpenAI API key and revoke or rotate that key in the OpenAI platform. Data already sent to a third-party service is subject to that provider’s retention and deletion policies.</p>
+        </section>
 
-Information is used only to:
+        <section class="section" id="changes">
+          <div class="section-head"><span class="section-number">07</span><h2>Changes to This Policy</h2></div>
+          <p>This policy may be updated when the application’s features, data handling, or applicable requirements change. The current version will be published on this page. Please review it periodically.</p>
+        </section>
 
-- Create marketing content.
-- Assist users in managing Facebook Pages.
-- Publish posts when explicitly authorized.
-- Improve the application's functionality.
+        <section class="section" id="contact">
+          <div class="section-head"><span class="section-number">08</span><h2>Contact</h2></div>
+          <p>For questions about this Privacy Policy or how information is handled by AI Marketing Facebook, contact the application operator using the details below.</p>
+          <div class="contact-card">
+            <div><div class="contact-label">Phone</div><div class="contact-value">0522.079.666</div></div>
+            <div><div class="contact-label">Zalo contact group</div><a class="contact-value" href="https://zalo.me/g/dawd6kya0jcqx8pdywn0" target="_blank" rel="noopener noreferrer">Contact via Zalo ↗</a></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
 
-We do not sell personal information to third parties.
-
-## 4. Data Storage and Security
-
-We take reasonable measures to protect information against unauthorized access, disclosure, or misuse.
-
-Access tokens and other sensitive information should be stored securely.
-
-## 5. Third-Party Services
-
-The application may use Meta Platforms services and OpenAI API services to provide its functionality. Their respective privacy policies apply.
-
-- Meta Privacy Policy: https://www.facebook.com/privacy/policy/
-- OpenAI Privacy Policy: https://openai.com/policies/privacy-policy/
-
-## 6. Data Deletion
-
-Users may request deletion of their data by contacting the application administrator.
-
-Contact email: phamvanba46@yahoo.com.vn
-
-## 7. Changes to This Policy
-
-This Privacy Policy may be updated from time to time.
-
-## 8. Contact
-
-For questions regarding this Privacy Policy, please contact:
-
-Email: phamvanba46@yahoo.com.vn
-
-Application: AI Marketing Facebook
+  <footer class="page">
+    <span>© AI Marketing Facebook</span>
+    <span>Privacy Policy · Built for clarity and control</span>
+  </footer>
+</body>
+</html>
